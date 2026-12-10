@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" fill="none">
+ <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" stroke="#e8efff" stroke-opacity=".23"/></pattern></defs>
+ <ellipse cx="555" cy="337" rx="406" ry="181" transform="rotate(22 555 337)" fill="#bac9e0" fill-opacity=".09" stroke="#eff4ff" stroke-opacity=".56" stroke-width="2"/>
+ <ellipse cx="555" cy="337" rx="390" ry="168" transform="rotate(22 555 337)" stroke="#eff4ff" stroke-opacity=".4"/>
+ <ellipse cx="450" cy="366" rx="510" ry="116" transform="rotate(-43 450 366)" fill="#a7b8d1" fill-opacity=".14" stroke="#f3f6ff" stroke-opacity=".66" stroke-width="2"/>
+ <ellipse cx="450" cy="366" rx="496" ry="101" transform="rotate(-43 450 366)" stroke="#f3f6ff" stroke-opacity=".38" stroke-width="2"/>
+ <g stroke="#f0f4ff" stroke-opacity=".56">
+   <circle cx="547" cy="350" r="102" fill="#a7b8d1" fill-opacity=".36" stroke-width="2"/>
+   <circle cx="547" cy="350" r="101" fill="url(#grid)" stroke="none"/>
+   <ellipse cx="547" cy="350" rx="53" ry="102"/><ellipse cx="547" cy="350" rx="101" ry="37"/>
+   <path d="M547 224v252m-126-126h252" stroke-dasharray="2 7"/>
+ </g>
+ <path d="M155 125v-19h19m-19 460v19h19m752-460v-19h-19m19 460v19h-19" stroke="#f0f4ff" stroke-opacity=".45"/>
+</svg>

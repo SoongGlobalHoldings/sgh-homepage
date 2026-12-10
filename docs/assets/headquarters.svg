@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 673 310" fill="none">
+ <defs><pattern id="grid" width="32" height="28" patternUnits="userSpaceOnUse"><path d="M32 0H0v28" stroke="#f0f5ff" stroke-opacity=".15" stroke-width="1"/></pattern>
+ <clipPath id="facade"><path d="M194 310q175-152 479-223v223z"/></clipPath></defs>
+ <path d="M0 0h673v310H0z" fill="#7a8ba4"/>
+ <path d="M0 0h673v310H0z" fill="url(#grid)"/>
+ <path d="M109 310V94l142 37v179z" fill="#b7c4d8" stroke="#e1e8f7" stroke-opacity=".56"/>
+ <path d="M140 103v207m31-198v198m34-189v189m-96-163 142 28m-142 27 142 22m-142 29 142 15" stroke="#44556e" stroke-opacity=".45"/>
+ <path d="M194 310q175-152 479-223v223z" fill="#50637e" stroke="#edf2fc" stroke-opacity=".7"/>
+ <g clip-path="url(#facade)" stroke="#eef4ff" stroke-opacity=".68">
+  <path d="M190 326Q350 194 673 109M193 358q192-134 480-194M193 390q207-122 480-167M204 421q172-98 469-136" stroke-width="2"/>
+  <path d="M236 153v157m30-157v157m36-182v182m44-207v207m51-215v215m57-234v234m61-248v248m67-280v280m73-298v298"/>
+ </g>
+ <path d="M0 236h90m-45-12v24m569-202h59m-30-12v24" stroke="#f3f6fb" stroke-opacity=".58"/>
+</svg>
